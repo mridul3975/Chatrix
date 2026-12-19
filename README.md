@@ -1,4 +1,4 @@
-# FALCONE
+# Huddle
 
 A real-time chat app: one-to-one messages, group rooms, a friend system, and Gemini answers inside any chat when you tag it. Built on Bun's own HTTP and WebSocket server, with no Express or Socket.IO.
 
